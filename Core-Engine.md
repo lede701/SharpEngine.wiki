@@ -1,0 +1,3 @@
+The core engine is based on multiple threads using a custom thread manager to abstract the Microsoft complexity of threading.  The main thread is responsible for all the Window events and UI requirements.  The second worker thread does more work which processes all the engines core functions.  These include the Render scene, Update scene, and Update the physics engine.
+
+As the engine becomes more developed many of the second functions will be moved to their own thread to help keep the more critical parts of the engine functional.
